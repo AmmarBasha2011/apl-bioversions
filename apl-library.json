@@ -1,20 +1,20 @@
 {
-  "name": "bioversions",
-  "package": "bioversions",
-  "version": "1.0.0",
-  "title": "مكتبة bioversions — مكتبة bioversions للغة APL للغة APL",
-  "description": "مكتبة bioversions للغة APL. كلمات عربية للغة APL تلف حزمة bioversions.",
-  "entry": "bioversions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bioversions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bioversions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bioversions"
+ "name": "bioversions",
+ "package": "bioversions",
+ "version": "1.0.0",
+ "title": "مكتبة bioversions للغة APL",
+ "description": "مكتبة bioversions للغة APL. كلمات عربية للغة APL تلف حزمة bioversions.",
+ "entry": "bioversions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bioversions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bioversions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bioversions"
 }
