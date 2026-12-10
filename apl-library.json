@@ -3,7 +3,7 @@
  "package": "bioversions",
  "version": "1.0.0",
  "title": "مكتبة bioversions للغة APL",
- "description": "مكتبة bioversions للغة APL. كلمات عربية للغة APL تلف حزمة bioversions.",
+ "description": "معرفة إصدارات قواعد البيانات الحيوية بأسماء عربية: تحميل الإصدارات وحفظها في JSON وYAML.",
  "entry": "bioversions_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
